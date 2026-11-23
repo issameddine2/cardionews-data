@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-16",
+  "updated": "2026-11-23",
   "events": [
     {
       "id": "aha-scientific-sessions-2026",
@@ -20,22 +20,6 @@
         "Prevention"
       ],
       "url": "https://professional.heart.org/en/meetings/scientific-sessions"
-    },
-    {
-      "id": "alfieri-s-bootcamp",
-      "name": "Alfieri's Bootcamp",
-      "organizer": "PCR",
-      "city": "",
-      "region": "Europe",
-      "start": "2026-11-09",
-      "end": "2026-11-11",
-      "timingNote": null,
-      "summary": "Certified small-group 3-day masterclass on mitral and tricuspid TEER for echocardiographers, surgeons and interventional cardiologists.",
-      "topics": [
-        "Structural",
-        "Interventional"
-      ],
-      "url": "https://www.pcronline.com/Courses/Alfieri-s-Bootcamp"
     },
     {
       "id": "esc-digital-ai-summit-2026",
@@ -82,7 +66,7 @@
       "start": "2026-11-22",
       "end": "2026-11-24",
       "timingNote": null,
-      "summary": "A cross-disciplinary Heart Team Course focused on transcatheter therapies for all three valves.",
+      "summary": "Cross-disciplinary Heart Team Course focusing on transcatheter therapies for all three valves.",
       "topics": [
         "Structural",
         "Interventional"
@@ -105,6 +89,22 @@
       "url": "https://www.pcronline.com"
     },
     {
+      "id": "the-9th-gis-annual-conference-2026",
+      "name": "The 9th GIS Annual Conference 2026",
+      "organizer": "Asian Pacific Society of Cardiology",
+      "city": "Dubai",
+      "region": "Middle East & Africa",
+      "start": "2026-11-26",
+      "end": "2026-11-28",
+      "timingNote": null,
+      "summary": "The 9th GIS Annual Conference 2026 takes place at the Intercontinental Dubai Festival City, UAE.",
+      "topics": [
+        "Interventional",
+        "Structural"
+      ],
+      "url": "https://www.apscardio.org/archives/1743"
+    },
+    {
       "id": "eacvi-2026",
       "name": "EACVI 2026",
       "organizer": "European Society of Cardiology",
@@ -113,7 +113,7 @@
       "start": "2026-12-03",
       "end": "2026-12-05",
       "timingNote": null,
-      "summary": "Uniting professionals across echocardiography, cardiovascular magnetic resonance, nuclear cardiology, and cardiac computed tomography.",
+      "summary": "Congress uniting professionals across echocardiography, cardiovascular magnetic resonance, nuclear cardiology, and cardiac computed tomography.",
       "topics": [
         "Imaging"
       ],
@@ -128,7 +128,7 @@
       "start": "2027-01-29",
       "end": "2027-01-30",
       "timingNote": null,
-      "summary": "A leading-edge interventional course in the Middle East where participants share knowledge, skills and experience each year.",
+      "summary": "Leading-edge interventional course in the Middle East where participants share knowledge, skills and experience each year.",
       "topics": [
         "Heart Failure",
         "Interventional",
@@ -148,7 +148,7 @@
       "start": "2027-01-29",
       "end": "2027-01-30",
       "timingNote": null,
-      "summary": "A course offering peers the opportunity to share knowledge, improve skills and gain insight into the future of valve interventions.",
+      "summary": "Course for peers to share knowledge, improve skills and gain insight into the future of valvular interventions in the Gulf region.",
       "topics": [
         "Structural",
         "Interventional"
@@ -164,7 +164,7 @@
       "start": "2027-01-29",
       "end": "2027-01-30",
       "timingNote": null,
-      "summary": "A highly practical course tailored to local practice, providing insights into the African continent's most prevalent issues.",
+      "summary": "Highly practical course tailored to local practice, providing insights into the African continent's most prevalent issues.",
       "topics": [
         "Heart Failure",
         "Interventional",
@@ -186,7 +186,8 @@
       "timingNote": null,
       "summary": "The home of the interventional community, where science becomes clinical practice.",
       "topics": [
-        "Interventional"
+        "Interventional",
+        "Structural"
       ],
       "url": "https://www.escardio.org/events/congresses/eapci-congress/"
     },
@@ -199,7 +200,7 @@
       "start": "2027-02-19",
       "end": "2027-02-21",
       "timingNote": null,
-      "summary": "An annual PCR course dedicated to valvular interventions, sharing best practice from Japan, Asia and beyond.",
+      "summary": "Annual PCR course dedicated to valvular interventions, sharing best practice from Japan, Asia and beyond.",
       "topics": [
         "Structural",
         "Interventional"
@@ -215,7 +216,7 @@
       "start": "2027-03-19",
       "end": "2027-03-20",
       "timingNote": null,
-      "summary": "This year's main theme is 'The Acute Heart Team in Action', with the congress held in Seville, Spain.",
+      "summary": "Congress with the main theme 'The Acute Heart Team in Action' in Seville, Spain.",
       "topics": [
         "Heart Failure",
         "Interventional",
@@ -227,6 +228,46 @@
       "url": "https://www.escardio.org/events/congresses/acute-cardiovascular-care/"
     },
     {
+      "id": "the-11th-congress-of-asia-pacific-pediatric-cardiac-society-appcs-2027",
+      "name": "The 11th Congress of Asia-Pacific Pediatric Cardiac Society (APPCS 2027)",
+      "organizer": "Asian Pacific Society of Cardiology",
+      "city": "Bangkok",
+      "region": "Rest of Asia",
+      "start": "2027-03-24",
+      "end": "2027-03-27",
+      "timingNote": null,
+      "summary": "The 11th Congress of Asia-Pacific Pediatric Cardiac Society takes place at Eastin Grand Hotel Phayathai in Bangkok, Thailand.",
+      "topics": [
+        "Heart Failure",
+        "Interventional",
+        "Structural",
+        "Electrophysiology",
+        "Imaging",
+        "Prevention"
+      ],
+      "url": "https://www.apscardio.org/archives/1764"
+    },
+    {
+      "id": "the-91th-annual-scientific-meeting-of-the-japanese-circulation-society",
+      "name": "The 91th Annual Scientific Meeting of the Japanese Circulation Society",
+      "organizer": "Asian Pacific Society of Cardiology",
+      "city": "Yokohama",
+      "region": "Japan",
+      "start": "2027-03-26",
+      "end": "2027-03-28",
+      "timingNote": null,
+      "summary": "The 91st Annual Scientific Meeting of the Japanese Circulation Society is held at Pacifico Yokohama and other venues in Yokohama, Japan.",
+      "topics": [
+        "Heart Failure",
+        "Interventional",
+        "Structural",
+        "Electrophysiology",
+        "Imaging",
+        "Prevention"
+      ],
+      "url": "https://www.apscardio.org/archives/1634"
+    },
+    {
       "id": "ehra-2027",
       "name": "EHRA 2027",
       "organizer": "European Society of Cardiology",
@@ -235,11 +276,28 @@
       "start": "2027-04-11",
       "end": "2027-04-13",
       "timingNote": null,
-      "summary": "Advancing the science of rhythm and driving progress in heart rhythm care.",
+      "summary": "Congress advancing the science of rhythm and driving progress in heart rhythm care.",
       "topics": [
         "Electrophysiology"
       ],
       "url": "https://www.escardio.org/events/congresses/ehra-congress/"
+    },
+    {
+      "id": "ishlt-47th-annual-meeting-scientific-sessions",
+      "name": "ISHLT 47th Annual Meeting & Scientific Sessions",
+      "organizer": "Asian Pacific Society of Cardiology",
+      "city": "Sydney",
+      "region": "Oceania",
+      "start": "2027-04-14",
+      "end": "2027-04-17",
+      "timingNote": null,
+      "summary": "The ISHLT 47th Annual Meeting & Scientific Sessions is held at the International Convention Centre Sydney, NSW, Australia.",
+      "topics": [
+        "Heart Failure",
+        "Interventional",
+        "Structural"
+      ],
+      "url": "https://www.apscardio.org/archives/1750"
     },
     {
       "id": "avam",
@@ -266,11 +324,31 @@
       "start": "2027-04-15",
       "end": "2027-04-17",
       "timingNote": null,
-      "summary": "Bringing together the prevention community to turn evidence into action.",
+      "summary": "Congress bringing together the prevention community to turn evidence into action.",
       "topics": [
         "Prevention"
       ],
       "url": "https://www.escardio.org/events/congresses/esc-preventive-cardiology/"
+    },
+    {
+      "id": "national-heart-association-of-malaysia-congress-2027",
+      "name": "National Heart Association of Malaysia Congress 2027",
+      "organizer": "Asian Pacific Society of Cardiology",
+      "city": "Kuala Lumpur",
+      "region": "Rest of Asia",
+      "start": "2027-04-16",
+      "end": "2027-04-18",
+      "timingNote": null,
+      "summary": "The National Heart Association of Malaysia Congress 2027 is held at the KL Convention Centre in Kuala Lumpur, Malaysia.",
+      "topics": [
+        "Heart Failure",
+        "Interventional",
+        "Structural",
+        "Electrophysiology",
+        "Imaging",
+        "Prevention"
+      ],
+      "url": "https://www.apscardio.org/archives/1630"
     },
     {
       "id": "pcr-fellows-course",
@@ -281,7 +359,7 @@
       "start": "2027-05-17",
       "end": "2027-05-17",
       "timingNote": null,
-      "summary": "An educational course for fellows and early-stage interventionalists, held in Paris.",
+      "summary": "Fellows Course for Fellows and physicians at an early stage of practice as interventionalists.",
       "topics": [
         "Heart Failure",
         "Interventional",
@@ -301,7 +379,7 @@
       "start": "2027-05-17",
       "end": "2027-05-17",
       "timingNote": null,
-      "summary": "A meeting for key stakeholders in cardiovascular innovation to discover cutting-edge breakthroughs and network.",
+      "summary": "Meeting for key stakeholders in cardiovascular innovation to discover cutting-edge breakthroughs and network.",
       "topics": [
         "Heart Failure",
         "Interventional",
@@ -321,7 +399,7 @@
       "start": "2027-05-18",
       "end": "2027-05-21",
       "timingNote": null,
-      "summary": "A world-leading course in interventional cardiovascular medicine that gathers the global community each year.",
+      "summary": "World-leading course in interventional cardiovascular medicine that gathers the global community each year for learning.",
       "topics": [
         "Heart Failure",
         "Interventional",
@@ -341,7 +419,7 @@
       "start": "2027-05-22",
       "end": "2027-05-25",
       "timingNote": null,
-      "summary": "Advancing the future of heart failure, together.",
+      "summary": "Congress advancing the future of heart failure, together, in London, United Kingdom.",
       "topics": [
         "Heart Failure"
       ],
@@ -356,7 +434,7 @@
       "start": "2027-06-04",
       "end": "2027-06-05",
       "timingNote": null,
-      "summary": "Implementing excellence in Cardio-Oncology, held in Porto, Portugal.",
+      "summary": "Congress focused on implementing excellence in cardio-oncology in Porto, Portugal.",
       "topics": [
         "Heart Failure",
         "Interventional",
@@ -366,6 +444,26 @@
         "Prevention"
       ],
       "url": "https://www.escardio.org/events/congresses/esc-cardio-oncology/"
+    },
+    {
+      "id": "acc-asia-and-hkcc-s-35th-annual-scientific-congress",
+      "name": "ACC Asia and HKCC's 35th Annual Scientific Congress",
+      "organizer": "Asian Pacific Society of Cardiology",
+      "city": "Hong Kong",
+      "region": "China",
+      "start": "2027-06-11",
+      "end": "2027-06-13",
+      "timingNote": null,
+      "summary": "ACC Asia and HKCC's 35th Annual Scientific Congress takes place at the Hong Kong Convention and Exhibition Centre, Hong Kong.",
+      "topics": [
+        "Heart Failure",
+        "Interventional",
+        "Structural",
+        "Electrophysiology",
+        "Imaging",
+        "Prevention"
+      ],
+      "url": "https://www.apscardio.org/archives/1638"
     },
     {
       "id": "acnap-2027",
@@ -388,6 +486,23 @@
       "url": "https://www.escardio.org/events/congresses/acnap-congress/"
     },
     {
+      "id": "alfieri-s-bootcamp",
+      "name": "Alfieri's Bootcamp",
+      "organizer": "PCR",
+      "city": "",
+      "region": "Europe",
+      "start": "2027-06-14",
+      "end": "2027-06-16",
+      "timingNote": null,
+      "summary": "Certified small-group 3-day masterclass on mitral and tricuspid TEER, for echocardiographers, surgeons and interventional cardiologists.",
+      "topics": [
+        "Structural",
+        "Interventional",
+        "Imaging"
+      ],
+      "url": "https://www.pcronline.com/Courses/Alfieri-s-Bootcamp"
+    },
+    {
       "id": "esc-congress-2027",
       "name": "ESC Congress 2027",
       "organizer": "European Society of Cardiology",
@@ -396,7 +511,7 @@
       "start": "2027-08-27",
       "end": "2027-08-30",
       "timingNote": null,
-      "summary": "The ESC Congress 2027 will take place in Milan, Italy, from 27 to 30 August.",
+      "summary": "ESC Congress 2027 is scheduled for 27 to 30 August 2027 in Milan, Italy, as the next future ESC Congress destination.",
       "topics": [
         "Heart Failure",
         "Interventional",
@@ -416,10 +531,11 @@
       "start": "2027-09-23",
       "end": "2027-09-24",
       "timingNote": null,
-      "summary": "A valve course featuring LIVE educational cases and echo workshops for Latin America's valve community.",
+      "summary": "Course with LIVE educational cases, echoworkshops and practical insights for Latin America's valve community.",
       "topics": [
         "Structural",
-        "Interventional"
+        "Interventional",
+        "Imaging"
       ],
       "url": "https://www.pcronline.com/Courses/PCR-Rio-Valves"
     },
@@ -432,7 +548,7 @@
       "start": "2028-04-01",
       "end": "2028-04-03",
       "timingNote": null,
-      "summary": "The ACC's Annual Scientific Session & Expo, ACC.28, is scheduled for April 1–3, 2028 in Chicago, Illinois.",
+      "summary": "The American College of Cardiology's Annual Scientific Session & Expo, ACC.28, is scheduled for April 1 to 3, 2028 in Chicago, Illinois.",
       "topics": [
         "Heart Failure",
         "Interventional",
@@ -452,7 +568,7 @@
       "start": "2029-03-10",
       "end": "2029-03-12",
       "timingNote": null,
-      "summary": "The ACC's Annual Scientific Session & Expo, ACC.29, is scheduled for March 10–12, 2029 in Atlanta, Georgia.",
+      "summary": "The American College of Cardiology's Annual Scientific Session & Expo, ACC.29, is scheduled for March 10 to 12, 2029 in Atlanta, Georgia.",
       "topics": [
         "Heart Failure",
         "Interventional",
