@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "items": [
     {
       "id": "dgk-kardiale-bildgebung-2026",
@@ -22,7 +22,7 @@
       "start": "2027-03-31",
       "end": "2027-04-03",
       "note": null,
-      "summary": "The DGK annual meeting under the motto '100 Jahre DGK Wissen – Innovation – Zukunft' features interdisciplinary sessions and a young-researcher programme.",
+      "summary": "The 93rd DGK annual meeting at the Congress Center Mannheim, under the motto '100 Jahre DGK: Wissen – Innovation – Zukunft'.",
       "url": "https://herzmedizin.de/fuer-aerzte-und-fachpersonal/dgk/kongresse/93-dgk-jahrestagung"
     },
     {
@@ -34,7 +34,7 @@
       "start": "2027-06-03",
       "end": "2027-06-05",
       "note": null,
-      "summary": "An in-person echocardiography congress featuring practical user courses, honorary lectures, practice seminars and live demonstrations.",
+      "summary": "On-site echocardiography congress featuring hands-on user courses, honorary lectures, practice seminars and live demonstrations.",
       "url": "https://www.echokardiographie-leipzig.de/"
     },
     {
@@ -46,7 +46,7 @@
       "start": "2027-09-30",
       "end": "2027-10-02",
       "note": null,
-      "summary": "Five congresses under one roof at the Congress Centrum Hamburg, including Kardiologie Aktuell, Deutsche Rhythmus Tage, AGIK Live, DGK-Akademie and Basic Science Meeting.",
+      "summary": "Five congresses under one roof at the Congress Centrum Hamburg: Kardiologie Aktuell, Deutsche Rhythmus Tage, AGIK Live, DGK-Akademie and Basic Science Meeting.",
       "url": "https://herzmedizin.de/fuer-aerzte-und-fachpersonal/dgk/kongresse"
     },
     {
@@ -93,8 +93,8 @@
       "format": "Exam",
       "start": null,
       "end": null,
-      "note": "Dates not stated on this page.",
-      "summary": "The DGK-Akademie lists the European Exam in Core Cardiology (EECC) as an exam offer; this page gives no dates.",
+      "note": "No dates stated on this page.",
+      "summary": "The DGK-Akademie page links to the European Exam in Core Cardiology (EECC), with no dates or details given on this page.",
       "url": "https://herzmedizin.de/fuer-aerzte-und-fachpersonal/dgk/fortbilden/european-exam-core-cardiology-eecc"
     },
     {
@@ -105,8 +105,8 @@
       "format": "Course",
       "start": null,
       "end": null,
-      "note": "Dates not stated on this page.",
-      "summary": "The DGK-Akademie Quicklinks list an Extracorporeal Life Support (ECLS) course; this page gives no dates or location.",
+      "note": "No dates stated on this page.",
+      "summary": "The DGK-Akademie page links to an Extrakorporaler Life Support (ECLS) course, with no dates or details given on this page.",
       "url": "https://herzmedizin.de/fuer-aerzte-und-fachpersonal/dgk/fortbilden/extrakorporaler-life-support--ecls-"
     }
   ]
