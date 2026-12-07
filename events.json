@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "events": [
     {
       "id": "aha-scientific-sessions-2026",
@@ -112,7 +112,7 @@
       "start": "2027-01-29",
       "end": "2027-01-30",
       "timingNote": null,
-      "summary": "Leading-edge interventional course in the Middle East where participants gather each year to share knowledge and skills.",
+      "summary": "Leading-edge interventional course in the Middle East where participants share knowledge, skills and experience each year.",
       "topics": [
         "Heart Failure",
         "Interventional",
@@ -132,10 +132,9 @@
       "start": "2027-01-29",
       "end": "2027-01-30",
       "timingNote": null,
-      "summary": "PCR Course providing an opportunity to share knowledge, improve skills and gain insight into the future of valvular intervention.",
+      "summary": "Course offering peers the chance to share knowledge, improve skills and gain insight into the future of valvular interventions.",
       "topics": [
-        "Structural",
-        "Interventional"
+        "Structural"
       ],
       "url": "https://www.pcronline.com/Courses/PCR-Gulf-Valves"
     },
@@ -163,14 +162,15 @@
       "id": "eapci-2027",
       "name": "EAPCI 2027",
       "organizer": "European Society of Cardiology",
-      "city": "Milan",
+      "city": "Milan, Italy",
       "region": "Europe",
       "start": "2027-02-18",
       "end": "2027-02-20",
       "timingNote": null,
-      "summary": "The home of the interventional community, where science becomes clinical practice.",
+      "summary": "EAPCI 2027 is a percutaneous cardiovascular interventions congress held in Milan, Italy, from 18 to 20 February 2027.",
       "topics": [
-        "Interventional"
+        "Interventional",
+        "Structural"
       ],
       "url": "https://www.escardio.org/events/congresses/eapci-congress/"
     },
@@ -185,28 +185,23 @@
       "timingNote": null,
       "summary": "Annual PCR Course dedicated to valvular interventions, sharing best practice from Japan, Asia and beyond.",
       "topics": [
-        "Structural",
-        "Interventional"
+        "Structural"
       ],
       "url": "https://www.pcronline.com/Courses/PCR-Tokyo-Valves"
     },
     {
       "id": "esc-acute-cardiovascular-care-2027",
-      "name": "ESC Acute Cardiovascular Care 2027",
+      "name": "ESC Acute CardioVascular Care 2027",
       "organizer": "European Society of Cardiology",
-      "city": "Seville",
+      "city": "Seville, Spain",
       "region": "Europe",
       "start": "2027-03-19",
       "end": "2027-03-20",
       "timingNote": null,
-      "summary": "This year's main theme is 'The Acute Heart Team in Action'.",
+      "summary": "ESC Acute CardioVascular Care 2027 takes place in Seville, Spain, from 19 to 20 March 2027.",
       "topics": [
         "Heart Failure",
-        "Interventional",
-        "Structural",
-        "Electrophysiology",
-        "Imaging",
-        "Prevention"
+        "Interventional"
       ],
       "url": "https://www.escardio.org/events/congresses/acute-cardiovascular-care/"
     },
@@ -254,12 +249,12 @@
       "id": "ehra-2027",
       "name": "EHRA 2027",
       "organizer": "European Society of Cardiology",
-      "city": "Helsinki",
+      "city": "Helsinki, Finland",
       "region": "Europe",
       "start": "2027-04-11",
       "end": "2027-04-13",
       "timingNote": null,
-      "summary": "Advancing the science of rhythm and driving progress in heart rhythm care.",
+      "summary": "EHRA 2027 is a heart rhythm congress held in Helsinki, Finland, from 11 to 13 April 2027.",
       "topics": [
         "Electrophysiology"
       ],
@@ -293,8 +288,7 @@
       "timingNote": null,
       "summary": "Three days of high-level scientific exchange on valvular disease, with LIVE cases, interactive workshops and networking in Bordeaux.",
       "topics": [
-        "Structural",
-        "Interventional"
+        "Structural"
       ],
       "url": "https://www.pcronline.com/Courses/AVAM"
     },
@@ -302,12 +296,12 @@
       "id": "esc-preventive-cardiology-2027",
       "name": "ESC Preventive Cardiology 2027",
       "organizer": "European Society of Cardiology",
-      "city": "Lisbon",
+      "city": "Lisbon, Portugal",
       "region": "Europe",
       "start": "2027-04-15",
       "end": "2027-04-17",
       "timingNote": null,
-      "summary": "Bringing together the prevention community to turn evidence into action.",
+      "summary": "ESC Preventive Cardiology 2027 takes place in Lisbon, Portugal, from 15 to 17 April 2027.",
       "topics": [
         "Prevention"
       ],
@@ -342,7 +336,7 @@
       "start": "2027-05-17",
       "end": "2027-05-17",
       "timingNote": null,
-      "summary": "Educational Fellows Course for Fellows and early-stage interventionalists in Paris.",
+      "summary": "Educational course for Fellows and early-stage physicians starting out as interventionalists.",
       "topics": [
         "Heart Failure",
         "Interventional",
@@ -397,12 +391,12 @@
       "id": "heart-failure-2027",
       "name": "Heart Failure 2027",
       "organizer": "European Society of Cardiology",
-      "city": "London",
+      "city": "London, UK",
       "region": "Europe",
       "start": "2027-05-22",
       "end": "2027-05-25",
       "timingNote": null,
-      "summary": "Advancing the future of heart failure, together.",
+      "summary": "Heart Failure 2027 takes place in London, UK, from 22 to 25 May 2027.",
       "topics": [
         "Heart Failure"
       ],
@@ -412,18 +406,14 @@
       "id": "esc-cardio-oncology-2027",
       "name": "ESC Cardio-Oncology 2027",
       "organizer": "European Society of Cardiology",
-      "city": "Porto",
+      "city": "Porto, Portugal",
       "region": "Europe",
       "start": "2027-06-04",
       "end": "2027-06-05",
       "timingNote": null,
-      "summary": "Implementing excellence in Cardio-Oncology.",
+      "summary": "ESC Cardio-Oncology 2027 takes place in Porto, Portugal, from 4 to 5 June 2027.",
       "topics": [
         "Heart Failure",
-        "Interventional",
-        "Structural",
-        "Electrophysiology",
-        "Imaging",
         "Prevention"
       ],
       "url": "https://www.escardio.org/events/congresses/esc-cardio-oncology/"
@@ -452,18 +442,13 @@
       "id": "acnap-2027",
       "name": "ACNAP 2027",
       "organizer": "European Society of Cardiology",
-      "city": "Sophia Antipolis",
+      "city": "Sophia Antipolis, France",
       "region": "Europe",
       "start": "2027-06-11",
       "end": "2027-06-12",
       "timingNote": null,
-      "summary": "The leading congress for nurses and allied professionals committed to advancing patient-centred cardiovascular care.",
+      "summary": "ACNAP 2027 is a nursing and allied professions congress held in Sophia Antipolis, France, from 11 to 12 June 2027.",
       "topics": [
-        "Heart Failure",
-        "Interventional",
-        "Structural",
-        "Electrophysiology",
-        "Imaging",
         "Prevention"
       ],
       "url": "https://www.escardio.org/events/congresses/acnap-congress/"
@@ -479,8 +464,7 @@
       "timingNote": null,
       "summary": "Certified small-group 3-day masterclass on mitral and tricuspid TEER for echocardiographers, surgeons, and interventional cardiologists.",
       "topics": [
-        "Structural",
-        "Interventional"
+        "Structural"
       ],
       "url": "https://www.pcronline.com/Courses/Alfieri-s-Bootcamp"
     },
@@ -488,12 +472,12 @@
       "id": "esc-congress-2027",
       "name": "ESC Congress 2027",
       "organizer": "European Society of Cardiology",
-      "city": "Milan",
+      "city": "Milan, Italy",
       "region": "Europe",
       "start": "2027-08-27",
       "end": "2027-08-30",
       "timingNote": null,
-      "summary": "The ESC Congress 2027 takes place in Milan, Italy, from 27 to 30 August.",
+      "summary": "The ESC Congress 2027 takes place in Milan, Italy, from 27 to 30 August 2027.",
       "topics": [
         "Heart Failure",
         "Interventional",
@@ -513,10 +497,9 @@
       "start": "2027-09-23",
       "end": "2027-09-24",
       "timingNote": null,
-      "summary": "Valve course featuring LIVE educational cases, echo workshops and practical insights for Latin America's valve community.",
+      "summary": "Valve course for Latin America's valve community featuring LIVE educational cases, echoworkshops and practical insights.",
       "topics": [
-        "Structural",
-        "Interventional"
+        "Structural"
       ],
       "url": "https://www.pcronline.com/Courses/PCR-Rio-Valves"
     },
@@ -551,21 +534,20 @@
       "timingNote": null,
       "summary": "Cross-disciplinary Heart Team Course focusing on transcatheter therapies for all three valves.",
       "topics": [
-        "Structural",
-        "Interventional"
+        "Structural"
       ],
       "url": "https://www.pcronline.com/Courses/PCR-London-Valves"
     },
     {
       "id": "acc-28",
-      "name": "ACC.28",
+      "name": "ACC.28 Annual Scientific Session & Expo",
       "organizer": "American College of Cardiology",
       "city": "Chicago, IL",
       "region": "Americas",
       "start": "2028-04-01",
       "end": "2028-04-03",
       "timingNote": null,
-      "summary": "ACC's Annual Scientific Session & Expo, listed on the future meetings page, will be held in Chicago, Illinois.",
+      "summary": "The American College of Cardiology's Annual Scientific Session & Expo, ACC.28, is scheduled for April 1–3, 2028, in Chicago, Illinois.",
       "topics": [
         "Heart Failure",
         "Interventional",
@@ -580,12 +562,12 @@
       "id": "esc-congress-2028",
       "name": "ESC Congress 2028",
       "organizer": "European Society of Cardiology",
-      "city": "Paris",
+      "city": "Paris, France",
       "region": "Europe",
       "start": "2028-08-25",
       "end": "2028-08-28",
       "timingNote": null,
-      "summary": "The ESC Congress 2028 takes place in Paris, France, from 25 to 28 August.",
+      "summary": "The ESC Congress 2028 takes place in Paris, France, from 25 to 28 August 2028.",
       "topics": [
         "Heart Failure",
         "Interventional",
@@ -598,14 +580,14 @@
     },
     {
       "id": "acc-29",
-      "name": "ACC.29",
+      "name": "ACC.29 Annual Scientific Session & Expo",
       "organizer": "American College of Cardiology",
       "city": "Atlanta, GA",
       "region": "Americas",
       "start": "2029-03-10",
       "end": "2029-03-12",
       "timingNote": null,
-      "summary": "ACC's Annual Scientific Session & Expo, listed on the future meetings page, will be held in Atlanta, Georgia.",
+      "summary": "The American College of Cardiology's Annual Scientific Session & Expo, ACC.29, is scheduled for March 10–12, 2029, in Atlanta, Georgia.",
       "topics": [
         "Heart Failure",
         "Interventional",

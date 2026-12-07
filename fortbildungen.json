@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "items": [
     {
       "id": "dgk-kardiale-bildgebung-2026",
@@ -22,7 +22,7 @@
       "start": "2027-03-31",
       "end": "2027-04-03",
       "note": null,
-      "summary": "The 93rd DGK annual meeting at the Congress Center Mannheim, under the motto '100 Jahre DGK: Wissen – Innovation – Zukunft'.",
+      "summary": "The 93rd DGK annual meeting takes place in Mannheim under the motto '100 Jahre DGK Wissen – Innovation – Zukunft', with interdisciplinary sessions and a young researcher programme.",
       "url": "https://herzmedizin.de/fuer-aerzte-und-fachpersonal/dgk/kongresse/93-dgk-jahrestagung"
     },
     {
@@ -34,7 +34,7 @@
       "start": "2027-06-03",
       "end": "2027-06-05",
       "note": null,
-      "summary": "On-site echocardiography congress featuring hands-on user courses, honorary lectures, practice seminars and live demonstrations.",
+      "summary": "The German Echocardiography Congress 2027 is an in-person event in Leipzig offering practical user courses, honorary lectures and live-demonstration sessions on echocardiography.",
       "url": "https://www.echokardiographie-leipzig.de/"
     },
     {
@@ -46,8 +46,20 @@
       "start": "2027-09-30",
       "end": "2027-10-02",
       "note": null,
-      "summary": "Five congresses under one roof at the Congress Centrum Hamburg: Kardiologie Aktuell, Deutsche Rhythmus Tage, AGIK Live, DGK-Akademie and Basic Science Meeting.",
-      "url": "https://herzmedizin.de/fuer-aerzte-und-fachpersonal/dgk/kongresse"
+      "summary": "The DGK Herztage 2027 combine five congresses under one roof at the Congress Centrum Hamburg, including Kardiologie Aktuell, Deutsche Rhythmus Tage and the DGK-Akademie.",
+      "url": "https://herzmedizin.de/fuer-aerzte-und-fachpersonal/dgk/kongresse/dgk-herztage-2027"
+    },
+    {
+      "id": "dgk-kardiale-bildgebung-2027",
+      "title": "DGK.Kardiale Bildgebung 2027",
+      "organizer": "Deutsche Gesellschaft für Kardiologie (DGK)",
+      "city": "Köln",
+      "format": "Congress",
+      "start": "2027-11-04",
+      "end": "2027-11-06",
+      "note": null,
+      "summary": "The DGK.Kardiale Bildgebung 2027 is an in-person congress in Cologne's Sartory Säle covering echocardiography, cardiac MRI and cardiac CT.",
+      "url": "https://kardiale-bildgebung.de/"
     },
     {
       "id": "dgk-akademie-course-calendar",
@@ -93,8 +105,8 @@
       "format": "Exam",
       "start": null,
       "end": null,
-      "note": "No dates stated on this page.",
-      "summary": "The DGK-Akademie page links to the European Exam in Core Cardiology (EECC), with no dates or details given on this page.",
+      "note": "No exact dates stated on the page.",
+      "summary": "The European Exam in Core Cardiology (EECC) is offered through the DGK-Akademie, with details available on its dedicated page.",
       "url": "https://herzmedizin.de/fuer-aerzte-und-fachpersonal/dgk/fortbilden/european-exam-core-cardiology-eecc"
     },
     {
@@ -105,8 +117,8 @@
       "format": "Course",
       "start": null,
       "end": null,
-      "note": "No dates stated on this page.",
-      "summary": "The DGK-Akademie page links to an Extrakorporaler Life Support (ECLS) course, with no dates or details given on this page.",
+      "note": "No exact dates stated on the page.",
+      "summary": "The Extrakorporaler Life Support (ECLS) course is offered through the DGK-Akademie, with details available on its dedicated page.",
       "url": "https://herzmedizin.de/fuer-aerzte-und-fachpersonal/dgk/fortbilden/extrakorporaler-life-support--ecls-"
     }
   ]
