@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "items": [
-    {
-      "id": "dgk-kardiale-bildgebung-2026",
-      "title": "DGK.Kardiale Bildgebung 2026",
-      "organizer": "Deutsche Gesellschaft für Kardiologie (DGK)",
-      "city": "Köln",
-      "format": "Congress",
-      "start": "2026-11-05",
-      "end": "2026-11-07",
-      "note": null,
-      "summary": "In-person congress in Cologne's Sartory Ssäle covering echocardiography, cardiac MRI and cardiac CT.",
-      "url": "https://kardiale-bildgebung.de/"
-    },
     {
       "id": "93-dgk-jahrestagung",
       "title": "93. DGK-Jahrestagung",
@@ -22,7 +10,7 @@
       "start": "2027-03-31",
       "end": "2027-04-03",
       "note": null,
-      "summary": "The 93rd DGK annual meeting takes place in Mannheim under the motto '100 Jahre DGK Wissen – Innovation – Zukunft', with interdisciplinary sessions and a young researcher programme.",
+      "summary": "The DGK annual meeting in Mannheim under the motto '100 Jahre DGK Wissen – Innovation – Zukunft', with sessions on heart failure, arrhythmias and interventional cardiology.",
       "url": "https://herzmedizin.de/fuer-aerzte-und-fachpersonal/dgk/kongresse/93-dgk-jahrestagung"
     },
     {
@@ -34,8 +22,8 @@
       "start": "2027-06-03",
       "end": "2027-06-05",
       "note": null,
-      "summary": "The German Echocardiography Congress 2027 is an in-person event in Leipzig offering practical user courses, honorary lectures and live-demonstration sessions on echocardiography.",
-      "url": "https://www.echokardiographie-leipzig.de/"
+      "summary": "An in-person echocardiography congress in Leipzig offering practical user courses, honorary lectures and live-demonstration sessions.",
+      "url": "https://herzmedizin.de/fuer-aerzte-und-fachpersonal/dgk/kongresse/dek"
     },
     {
       "id": "dgk-herztage-2027",
@@ -46,7 +34,7 @@
       "start": "2027-09-30",
       "end": "2027-10-02",
       "note": null,
-      "summary": "The DGK Herztage 2027 combine five congresses under one roof at the Congress Centrum Hamburg, including Kardiologie Aktuell, Deutsche Rhythmus Tage and the DGK-Akademie.",
+      "summary": "Five congresses under one roof at the Congress Centrum Hamburg, including Kardiologie Aktuell, Deutsche Rhythmus Tage, AGIK Live, DGK-Akademie and Basic Science Meeting.",
       "url": "https://herzmedizin.de/fuer-aerzte-und-fachpersonal/dgk/kongresse/dgk-herztage-2027"
     },
     {
@@ -58,8 +46,8 @@
       "start": "2027-11-04",
       "end": "2027-11-06",
       "note": null,
-      "summary": "The DGK.Kardiale Bildgebung 2027 is an in-person congress in Cologne's Sartory Säle covering echocardiography, cardiac MRI and cardiac CT.",
-      "url": "https://kardiale-bildgebung.de/"
+      "summary": "An in-person congress in Cologne's Sartory Säle covering echocardiography, cardiac MRI and cardiac computed tomography.",
+      "url": "https://herzmedizin.de/fuer-aerzte-und-fachpersonal/dgk/kongresse/kardiale-Bildgebung"
     },
     {
       "id": "dgk-akademie-course-calendar",
